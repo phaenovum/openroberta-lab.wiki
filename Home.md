@@ -45,7 +45,7 @@ We added some features we were missing from original ORL:
 - random selection of a background image to achieve a random arrangement of the colors of the paths in Rainbow Challenge MS/HS 
 - positioning of multiple objects/obstacles to set the walls in the Labyrinth Challenge and to mark the path ends in the Rainbow Challenge
 - invisible waypoints to check if the robot reaches a goal on the intended path (e.g. black line in LineFollowing Challenge) and calculate points accordingly
-- A stopwatch to measure the time to reach the goal and award points accordingly.
+- stopwatch to measure the time to reach the goal and award points accordingly.
 
 We have also integrated ORL into our Team Management Portal so that teams can upload their solutions and points will be scored automatically. But these changes are reverted on the branch [feature/roborave-de](https://github.com/phaenovum/openroberta-lab) since the code of our Team Management Portal has not been published (yet).
 
